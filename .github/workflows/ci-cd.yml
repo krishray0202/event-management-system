@@ -11,7 +11,7 @@ env:
   DOTNET_VERSION: '8.0.x'
   API_PROJECT: src/BookMyEvent.Api/BookMyEvent.Api.csproj
   # TODO: replace with the exact name of your Azure App Service
-  AZURE_WEBAPP_NAME: your-app-service-name
+  AZURE_WEBAPP_NAME: bookmyevent-app
 
 jobs:
   build-and-test:
